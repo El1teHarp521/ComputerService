@@ -1,0 +1,20 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:computer_service_kr3;MODE=PostgreSQL;DB_CLOSE_DELAY=-1
+    username: sa
+    password: ""
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+  flyway:
+    enabled: false
+
+forecast:
+  cache-dir: ${DJL_CACHE_DIR:/tmp/djl_cache}
+
+app:
+  jwt:
+    secret-base64: MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=
+  bootstrap:
+    email: ""
+    password: ""
